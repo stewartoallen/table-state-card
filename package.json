@@ -1,6 +1,6 @@
 {
   "name": "table-state-card",
-  "version": "0.1.0",
+  "version": "0.1.5",
   "description": "Compact Home Assistant Lovelace table with toggles, values, and sparklines.",
   "type": "module",
   "private": true,

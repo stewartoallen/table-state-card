@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.5
+
+- Publish the current card as a GitHub release for HACS.
+- Align the package version and installation instructions with the release.
+
 ## 0.1.0
 
 - Initial public release candidate.

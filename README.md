@@ -13,15 +13,14 @@ It is intended for dense operational views where stock entity rows, graph cards,
 ### HACS
 
 1. Open HACS in Home Assistant.
-2. Add this repository as a custom repository:
+2. Search for **Table State Card**. Until it appears in the default HACS catalog, add this URL as a custom repository and select **Dashboard** as its category:
 
 ```text
 https://github.com/stewartoallen/table-state-card
 ```
 
-3. Select category **Dashboard**.
-4. Install **Table State Card**.
-5. Refresh the browser.
+3. Install **Table State Card**.
+4. Refresh the browser.
 
 HACS should add the dashboard resource automatically. If you need to add it manually, use:
 
